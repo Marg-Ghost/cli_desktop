@@ -98,17 +98,6 @@ python -m pip install -r requirements.txt
 python -m uvicorn server:app --reload --port 4300
 ```
 
-## Run with Docker
-
-Build and run the image from the repository root, passing credentials through environment variables:
-
-```sh
-docker build -t marg-file-manager .
-docker run --rm -p 4300:4300 -e APP_USER=your-user -e PASSWORD=replace-with-a-long-unique-password marg-file-manager
-```
-
-Open <http://localhost:4300>. The current Docker setup does not persist changes to notes and uploaded media when the container is removed.
-
 ## Pages and API
 
 | Page | Endpoint | Status |
