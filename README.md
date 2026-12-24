@@ -13,7 +13,7 @@ The program uses POSIX terminal APIs and Linux `/proc/self/exe`, so it is not cu
 
 ## How I use it:
 1. Compile the .c file with: `gcc desktop.c -o cli_desktop`
-2. put the compiled version of the "desktop.c" file and the "open.sh" into your '~' Directory.
+2. put the compiled version of the "desktop.c" file and the "open.sh" into your '~' Directory: `mv cli_desktop open.sh ~`
 3. Put This into your `.bashrc` file:
 ``
 tui(){
