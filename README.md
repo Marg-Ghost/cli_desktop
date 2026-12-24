@@ -11,23 +11,16 @@ A small terminal file manager written in C for Linux. It lists files and directo
 
 The program uses POSIX terminal APIs and Linux `/proc/self/exe`, so it is not currently portable to Windows or macOS without changes.
 
-## Build and run
-
-From the repository directory:
-
-```sh
-gcc -std=gnu11 -Wall -Wextra -o cli_desktop desktop.c
-./open.sh
-```
-
-The file manager starts in the current working directory. To browse another directory, run the script by its full path while your shell is in that directory:
-
-```sh
-cd /path/to/browse
-/path/to/cli-desktop-repository/open.sh
-```
-
-The compiled executable, `state.txt`, and the `ressources/` directory must stay together. The state and ASCII-art resources are resolved relative to the executable.
+## How I use it:
+1. Compile the .c file with: `gcc desktop.c -o cli_desktop`
+2. put the compiled version of the "desktop.c" file and the "open.sh" into your '~' Directory.
+3. Put This into your `.bashrc` file:
+``
+tui(){
+        source ~/open.sh
+}
+``
+4. now you can use the desktop across your entire file system, by calling `tui`.
 
 ## Controls
 
