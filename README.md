@@ -70,22 +70,7 @@ A small personal file manager built with FastAPI and a static HTML/CSS/JavaScrip
 
 - Python 3.11 or newer
 - Dependencies listed in `requirements.txt`
-- Docker, if using the container setup
 
-## Run locally
-
-Set credentials before starting the app. Replace these example values with your own:
-
-```powershell
-$env:APP_USER = "your-user"
-$env:PASSWORD = "replace-with-a-long-unique-password"
-py -3.11 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m uvicorn server:app --reload --port 4300
-```
-
-Open <http://localhost:4300>. The interactive API documentation is at <http://localhost:4300/docs>.
 
 On Linux or macOS, activate the environment and set credentials like this:
 
